@@ -1,0 +1,11 @@
+E:\ATechnology\task\api\GeoBlocker\Domian\bin\Debug\net8.0\Domian.deps.json
+E:\ATechnology\task\api\GeoBlocker\Domian\bin\Debug\net8.0\Domian.dll
+E:\ATechnology\task\api\GeoBlocker\Domian\bin\Debug\net8.0\Domian.pdb
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\Domian.GeneratedMSBuildEditorConfig.editorconfig
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\Domian.AssemblyInfoInputs.cache
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\Domian.AssemblyInfo.cs
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\Domian.csproj.CoreCompileInputs.cache
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\Domian.dll
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\refint\Domian.dll
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\Domian.pdb
+E:\ATechnology\task\api\GeoBlocker\Domian\obj\Debug\net8.0\ref\Domian.dll
